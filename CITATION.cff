@@ -1,0 +1,40 @@
+cff-version: "1.2.0"
+message: "Cite the manuscript for the mathematics. Cite the software version and Lean declaration for a formal result. Only the original Lean 4 and Python source code is licensed under Apache 2.0."
+type: software
+title: "Composite Exchange and Force Readings — Lean proofs and verification programs"
+authors:
+  - family-names: "Yaman"
+    given-names: "Serdar"
+    orcid: "https://orcid.org/0009-0005-8060-5126"
+repository-code: "https://github.com/Mathematics-of-Relational-Organisation/composite-exchange-and-force-readings"
+license-url: "https://github.com/Mathematics-of-Relational-Organisation/composite-exchange-and-force-readings/blob/v1.0.0/LICENSE"
+abstract: "The formal companion covers selected steps in Volume VIII on matched exchange, partial readings, common sources and signed response. The calculations compare matched exchanges, inverse readings, scalar profiles and paired receiver scores. The comparison protocols require the preparation and calibration specified in the text."
+keywords:
+  - "exchange"
+  - "composite systems"
+  - "identifiability"
+  - "force readings"
+  - "Lean 4"
+  - "formal verification"
+version: "1.0.0"
+doi: "10.5281/zenodo.25243844"
+date-released: "2026-12-15"
+preferred-citation:
+  type: report
+  notes: "Working paper"
+  title: "Composite Exchange and Force Readings — Common motion, signed transfer and unresolved interiors"
+  authors:
+    - family-names: "Yaman"
+      given-names: "Serdar"
+      orcid: "https://orcid.org/0009-0005-8060-5126"
+  edition: "Review edition"
+  year: 2026
+  copyright: "© 2026 Serdar Yaman. All rights reserved."
+  license-url: "https://github.com/Mathematics-of-Relational-Organisation/composite-exchange-and-force-readings/blob/v1.0.0/LICENSE-DOCS"
+  version: "1.0.0"
+  collection-title: "The Mathematics of Relational Organisation"
+  volume: "VIII"
+  doi: "10.5281/zenodo.25243817"
+  publisher:
+    name: "Zenodo"
+  date-published: "2026-12-15"

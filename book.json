@@ -1,0 +1,40 @@
+{
+  "series": "The Mathematics of Relational Organisation",
+  "volume": "Volume VIII",
+  "title": "Composite Exchange and Force Readings",
+  "subtitle": "Common motion, signed transfer and unresolved interiors",
+  "author": "Serdar Yaman",
+  "date": "December 2026",
+  "edition": "Review edition",
+  "slug": "composite-exchange-and-force-readings",
+  "requires": [
+    "what-present-relations-determine",
+    "distinctions-in-relation",
+    "native-dynamics-and-reachability",
+    "records-and-prediction",
+    "persistence-formation-and-release",
+    "the-organisation-of-matter"
+  ],
+  "orcid": "0009-0005-8060-5126",
+  "version": "1.0.0",
+  "release_date": "2026-12-15",
+  "publication_doi": "10.5281/zenodo.25243817",
+  "software_doi": "10.5281/zenodo.25243844",
+  "summary": "Two composites can agree in their separate states, joint spectrum and correlation cost and still respond at different rates. We reduce a matched exchange to its boundary action, identify the information needed for uninterrupted prediction and test what changes when partners are replaced. The same exchange gives common approach, signed transfer and a scalar oscillation. A separately controlled experiment compares two receivers coupled to one source. We end by relating the exchange rate to a clock reading under a specified alignment.",
+  "publication_type": "working-paper",
+  "focus": 8,
+  "prerequisites": [
+    "the-organisation-of-matter"
+  ],
+  "leanRoots": [
+    "."
+  ],
+  "software_summary": "The formal companion covers selected steps in Volume VIII on matched exchange, partial readings, common sources and signed response. The calculations compare matched exchanges, inverse readings, scalar profiles and paired receiver scores. The comparison protocols require the preparation and calibration specified in the text.",
+  "keywords": [
+    "exchange",
+    "composite systems",
+    "identifiability",
+    "force readings"
+  ],
+  "availability": "Run `make examples` to check the reduced exchange, scalar and alignment laws, the four interior tables, the calibrated clock tests and the values plotted in the figures. No new experimental data are reported."
+}

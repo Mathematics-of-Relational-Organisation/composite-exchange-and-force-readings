@@ -1,0 +1,40 @@
+% Construction 4.4. Matched-pattern counts (out of 48) and transfer from Theorem 2.2.
+\node[lead,anchor=west] at (1,63) {Interior pairs};
+\node[lead,anchor=west] at (86,63) {Fraction of the mark transferred};
+\foreach \base/\cc/\tag/\diag/\off/\rr in {0/blueink/1/2/8/24,40/accent/2/8/2/36}{
+  \begin{scope}[shift={(\base,0)}]
+    \node[platecap,text=\cc] at (20,55.5) {Table \tag};
+    \foreach \i/\lab in {0/F,1/H,2/T}{
+      \fill[\cc!13] (9+8*\i,41-8*\i) rectangle ++(8,8);
+      \node[note] at (13+8*\i,51) {$\lab$};
+      \node[note] at (5,45-8*\i) {$\lab$};
+    }
+    \foreach \i in {0,...,3}{
+      \draw[gridline] (9,25+8*\i)--(33,25+8*\i);
+      \draw[gridline] (9+8*\i,25)--(9+8*\i,49);}
+    \foreach \ix/\iy/\k in {0/0/\diag,0/1/\off,0/2/1,1/0/\off,1/1/\diag,1/2/3,2/0/1,2/1/3,2/2/20}{
+      \ifnum\ix=\iy
+        \node[lead,text=\cc] at (13+8*\ix,45-8*\iy) {\k};
+      \else
+        \node[note] at (13+8*\ix,45-8*\iy) {\k};
+      \fi}
+    \node[note,text=\cc] at (21,19.5) {$r=\rr/48$};
+    \draw[line width=1.2pt,\cc] (5,11)--(12,11);
+    \ifnum\tag=1
+      \node[note,anchor=west] at (13,11) {$\log(5/3)$};
+    \else
+      \node[note,anchor=west] at (13,11) {$\log(11/5)$};
+    \fi
+  \end{scope}}
+\draw[gridline] (79,5)--(79,65);
+\foreach \i in {0,5,10,15}{
+ \draw[gridline] (96,13+2.7*\i)--(144,13+2.7*\i);
+ \node[note,anchor=east] at (95,13+2.7*\i) {\i\%};}
+\draw[wire] (96,56)--(96,13)--(144,13);
+\foreach \xt/\lab in {96/0,120/0.5,144/1}
+  \node[note] at (\xt,9) {$\lab$};
+\node[note] at (120,3.6) {Extent $t$};
+\foreach \col/\freq/\val in {blueink/0.510825624/6.38,accent/0.788457360/14.75}{
+ \draw[curve,color=\col] plot[domain=0:1,samples=61] ({96+48*\x},{13+270*(sin(deg(\freq*\x/2)))^2});
+ \fill[\col] (144,13+2.7*\val) circle (.85);
+ \node[platecap,text=\col,anchor=west,inner sep=1pt] at (145,13+2.7*\val) {\val\%};}

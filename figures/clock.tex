@@ -1,0 +1,38 @@
+% Conditional sign laws of Propositions 5.5 and 5.6, and distance bounds in 5.8 and 5.9.
+\node[lead,anchor=west] at (1.5,63) {Which sign drives the clock?};
+\draw[gridline] (79,2)--(79,66);
+\tikzset{sign/.style={disc,minimum size=7.5mm,draw=ink,text=ink},clock/.style={sign,draw=accent,text=accent,fill=light}}
+\foreach \x/\lab in {4/Source,43/Body}{
+ \begin{scope}[shift={(\x,0)}]
+ \node[platecap] at (15,54) {\lab\ coupling};
+ \node[sign] (q) at (15,43) {$q$};
+ \node[sign] (b) at (5,28) {$b$};
+ \node[sign] (l) at (25,28) {$l$};
+ \draw[wire,->] (q)--(b);
+ \draw[wire,->] (q)--(l);
+ \ifnum\x=4
+ \node[clock] (z) at (15,15) {$z$};
+ \draw[wire,->,accent,line width=.9pt] (q)--(z);
+ \node[note] at (15,4.8) {$E[z\mid q]=\alpha+\beta q$};
+ \else
+ \node[clock] (z) at (5,15) {$z$};
+ \draw[wire,->,accent,line width=.9pt] (b)--(z);
+ \node[note] at (15,4.8) {$E[z\mid b]=\kappa b$};
+ \fi
+ \end{scope}}
+\node[lead,anchor=west] at (82,63) {Distance to the source family};
+\foreach \y in {20,34.5,49}{\draw[gridline] (86,\y-2.3)--(86,\y+2.3);}
+\foreach \x/\lab in {86/0,110/0.1,134/0.2}{
+ \draw[gridline] (\x,11)--(\x,13);
+ \node[note] at (\x,8.7) {$\lab$};}
+\draw[gridline] (86,12)--(146,12);
+\node[note] at (116,3.2) {Total variation};
+\node[note,anchor=west] at (84.5,55) {Free refitting};
+\node[note,anchor=west] at (84.5,40.5) {Reference fixed};
+\node[note,anchor=west] at (84.5,26) {Reference and $A_v$ fixed};
+\draw[accent,fill=white,line width=.95pt] (86,49) circle (1.25);
+\node[platecap,anchor=west] at (89,49) {$0$};
+\foreach \x/\y/\lab in {107.6/34.5/{9/100},140/20/{9/40}}{
+ \draw[accent,line width=1.4pt] (86,\y)--(\x,\y);
+ \fill[accent] (\x,\y) circle (1.25);
+ \node[platecap,anchor=west] at (\x+1.7,\y) {$\lab$};}

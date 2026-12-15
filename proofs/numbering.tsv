@@ -1,0 +1,30 @@
+id	number	kind	title
+D.45	1.1	Theorem	Exchange with unresolved interiors
+O.69	1.2	Proposition	A complete record for uninterrupted exchange
+R.63	1.3	Proposition	Keeping or replacing an interior
+S.1	2.1	Proposition	Body, source and reader balance
+S.34	2.2	Theorem	Common approach and signed transfer
+S.4	2.3	Proposition	Radial cost response
+S.5	2.4	Proposition	Finite slope cocycle
+M.1	2.5	Proposition	Symmetry components
+M.2	2.6	Proposition	Two curvature comparisons
+M.23	2.7	Proposition	A signed cost change and a neutral forecast
+M.26	3.1	Theorem	A common scalar motion
+M.27	3.2	Theorem	Scalar coupling and its error
+M.28	3.3	Proposition	Exact change of sign
+M.34	3.4	Construction	A shared reader for different sectors
+M.35	3.5	Theorem	Information in a scalar response curve
+C.10	4.1	Theorem	Receiver-inclusive census audit
+C.11	4.2	Proposition	Sharp-type and mixed-total accounts
+M.24	4.3	Theorem	Protected patterns and the exchange reading
+C.21	4.4	Construction	Equal inventories and different neutral rates
+S.24	5.1	Theorem	Uniform native common-source response
+S.25	5.2	Proposition	Source information and scalar insufficiency
+S.26	5.3	Proposition	Associative finite matching
+S.27	5.4	Proposition	Native preparation of matched source labels
+S.28	5.5	Proposition	Complete clock-inclusive law
+S.29	5.6	Proposition	Clock selection can change the response relation
+S.31	5.7	Theorem	Admission of a source-coupled table
+S.32	5.8	Theorem	Exact separation and its limit
+S.33	5.9	Proposition	Calibrated separation at zero bias
+C.22	6.1	Proposition	Clock response to relative alignment

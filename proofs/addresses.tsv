@@ -1,0 +1,30 @@
+id	number	kind	title	page	line	modules
+D.45	1.1	Theorem	Exchange with unresolved interiors	5	37	MroMatter.CompositeExchange
+O.69	1.2	Proposition	A complete record for uninterrupted exchange	6	63	
+R.63	1.3	Proposition	Keeping or replacing an interior	7	80	MroMatter.CompositeExchange
+S.1	2.1	Proposition	Body, source and reader balance	9	127	
+S.34	2.2	Theorem	Common approach and signed transfer	11	176	MroMatter.CompositeExchange
+S.4	2.3	Proposition	Radial cost response	13	233	
+S.5	2.4	Proposition	Finite slope cocycle	13	258	
+M.1	2.5	Proposition	Symmetry components	14	277	
+M.2	2.6	Proposition	Two curvature comparisons	15	304	
+M.23	2.7	Proposition	A signed cost change and a neutral forecast	16	339	MroMatter.CompositeExchange
+M.26	3.1	Theorem	A common scalar motion	18	386	MroPersistence.Matter
+M.27	3.2	Theorem	Scalar coupling and its error	19	406	MroPersistence.Matter
+M.28	3.3	Proposition	Exact change of sign	20	443	MroPersistence.Matter
+M.34	3.4	Construction	A shared reader for different sectors	21	471	MroPersistence.Matter
+M.35	3.5	Theorem	Information in a scalar response curve	22	494	MroPersistence.Matter
+C.10	4.1	Theorem	Receiver-inclusive census audit	23	532	
+C.11	4.2	Proposition	Sharp-type and mixed-total accounts	24	546	
+M.24	4.3	Theorem	Protected patterns and the exchange reading	24	572	MroMatter.CompositeExchange
+C.21	4.4	Construction	Equal inventories and different neutral rates	26	611	MroMatter.CompositeExchange
+S.24	5.1	Theorem	Uniform native common-source response	29	673	MroPersistence.CommonSource
+S.25	5.2	Proposition	Source information and scalar insufficiency	30	717	MroPersistence.CommonSource
+S.26	5.3	Proposition	Associative finite matching	31	743	
+S.27	5.4	Proposition	Native preparation of matched source labels	32	776	
+S.28	5.5	Proposition	Complete clock-inclusive law	33	809	MroExchange.Probes MroPersistence.MatchedClock
+S.29	5.6	Proposition	Clock selection can change the response relation	33	838	MroPersistence.MatchedClock MroPersistence.SelectionClosure
+S.31	5.7	Theorem	Admission of a source-coupled table	34	876	MroPersistence.MatchedClock
+S.32	5.8	Theorem	Exact separation and its limit	35	903	MroExchange.Probes MroPersistence.MatchedClock MroPersistence.SelectionClosure
+S.33	5.9	Proposition	Calibrated separation at zero bias	36	960	MroPersistence.MatchedClock
+C.22	6.1	Proposition	Clock response to relative alignment	39	1013	MroMatter.CompositeExchange

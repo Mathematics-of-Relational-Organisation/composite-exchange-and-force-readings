@@ -1,0 +1,33 @@
+name = "mroVolumeVIII"
+defaultTargets = ["MroVolumeVIII"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "MroVolumeVIII"
+roots = [
+  "MroExchange.Probes"
+]
+
+[[require]]
+name = "presentRelations"
+path = "../../what-present-relations-determine/lean"
+
+[[require]]
+name = "distinctionsInRelation"
+path = "../../distinctions-in-relation/lean"
+
+[[require]]
+name = "mroVolumeIII"
+path = "../../native-dynamics-and-reachability/lean"
+
+[[require]]
+name = "mroVolumeIV"
+path = "../../records-and-prediction/lean"
+
+[[require]]
+name = "mroVolumeV"
+path = "../../persistence-formation-and-release/lean"
+
+[[require]]
+name = "mroVolumeVII"
+path = "../../the-organisation-of-matter/lean"

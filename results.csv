@@ -1,0 +1,30 @@
+volume,id,number,kind,title,page,source,line,section
+Volume VIII,D.45,1.1,Theorem,Exchange with unresolved interiors,5,composite-exchange-and-force-readings.md,37,1. One exchange with unresolved interiors / 1.1 What the boundaries retain
+Volume VIII,O.69,1.2,Proposition,A complete record for uninterrupted exchange,6,composite-exchange-and-force-readings.md,63,1. One exchange with unresolved interiors / 1.2 Recovering the exchange rate from one mark
+Volume VIII,R.63,1.3,Proposition,Keeping or replacing an interior,7,composite-exchange-and-force-readings.md,80,1. One exchange with unresolved interiors / 1.3 Keeping or replacing the interiors
+Volume VIII,S.1,2.1,Proposition,"Body, source and reader balance",9,composite-exchange-and-force-readings.md,127,"2. Work, common approach and signed transfer / 2.1 Work, balance and the choice of a reading"
+Volume VIII,S.34,2.2,Theorem,Common approach and signed transfer,11,composite-exchange-and-force-readings.md,176,"2. Work, common approach and signed transfer / 2.2 Common approach and signed transfer"
+Volume VIII,S.4,2.3,Proposition,Radial cost response,13,composite-exchange-and-force-readings.md,233,"2. Work, common approach and signed transfer / 2.3 Radial cost and the comparison of slopes"
+Volume VIII,S.5,2.4,Proposition,Finite slope cocycle,13,composite-exchange-and-force-readings.md,258,"2. Work, common approach and signed transfer / 2.3 Radial cost and the comparison of slopes"
+Volume VIII,M.1,2.5,Proposition,Symmetry components,14,composite-exchange-and-force-readings.md,277,"2. Work, common approach and signed transfer / 2.4 Conjugation and exchange symmetries"
+Volume VIII,M.2,2.6,Proposition,Two curvature comparisons,15,composite-exchange-and-force-readings.md,304,"2. Work, common approach and signed transfer / 2.5 Curvature, signed cost and a neutral forecast"
+Volume VIII,M.23,2.7,Proposition,A signed cost change and a neutral forecast,16,composite-exchange-and-force-readings.md,339,"2. Work, common approach and signed transfer / 2.5 Curvature, signed cost and a neutral forecast"
+Volume VIII,M.26,3.1,Theorem,A common scalar motion,18,composite-exchange-and-force-readings.md,386,3. Scalar response and its inverse / 3.1 Scalar motion under exchange
+Volume VIII,M.27,3.2,Theorem,Scalar coupling and its error,19,composite-exchange-and-force-readings.md,406,3. Scalar response and its inverse / 3.2 Strength and error of the quadratic approximation
+Volume VIII,M.28,3.3,Proposition,Exact change of sign,20,composite-exchange-and-force-readings.md,443,3. Scalar response and its inverse / 3.3 Where the deviation changes sign
+Volume VIII,M.34,3.4,Construction,A shared reader for different sectors,21,composite-exchange-and-force-readings.md,471,3. Scalar response and its inverse / 3.4 What can a scalar response identify?
+Volume VIII,M.35,3.5,Theorem,Information in a scalar response curve,22,composite-exchange-and-force-readings.md,494,3. Scalar response and its inverse / 3.4 What can a scalar response identify?
+Volume VIII,C.10,4.1,Theorem,Receiver-inclusive census audit,23,composite-exchange-and-force-readings.md,532,4. What the separate inventories miss / 4.1 Hidden correlations and the size of a type class
+Volume VIII,C.11,4.2,Proposition,Sharp-type and mixed-total accounts,24,composite-exchange-and-force-readings.md,546,4. What the separate inventories miss / 4.1 Hidden correlations and the size of a type class
+Volume VIII,M.24,4.3,Theorem,Protected patterns and the exchange reading,24,composite-exchange-and-force-readings.md,572,4. What the separate inventories miss / 4.2 Protected patterns and shell response
+Volume VIII,C.21,4.4,Construction,Equal inventories and different neutral rates,26,composite-exchange-and-force-readings.md,611,4. What the separate inventories miss / 4.3 Different rates at equal inventories
+Volume VIII,S.24,5.1,Theorem,Uniform native common-source response,29,composite-exchange-and-force-readings.md,673,"5. One source, two receivers and a clock / 5.1 Two receivers coupled to one source"
+Volume VIII,S.25,5.2,Proposition,Source information and scalar insufficiency,30,composite-exchange-and-force-readings.md,717,"5. One source, two receivers and a clock / 5.1 Two receivers coupled to one source"
+Volume VIII,S.26,5.3,Proposition,Associative finite matching,31,composite-exchange-and-force-readings.md,743,"5. One source, two receivers and a clock / 5.2 Matching and preparing the boundary states"
+Volume VIII,S.27,5.4,Proposition,Native preparation of matched source labels,32,composite-exchange-and-force-readings.md,776,"5. One source, two receivers and a clock / 5.2 Matching and preparing the boundary states"
+Volume VIII,S.28,5.5,Proposition,Complete clock-inclusive law,33,composite-exchange-and-force-readings.md,809,"5. One source, two receivers and a clock / 5.3 Where the clock couples"
+Volume VIII,S.29,5.6,Proposition,Clock selection can change the response relation,33,composite-exchange-and-force-readings.md,838,"5. One source, two receivers and a clock / 5.3 Where the clock couples"
+Volume VIII,S.31,5.7,Theorem,Admission of a source-coupled table,34,composite-exchange-and-force-readings.md,876,"5. One source, two receivers and a clock / 5.4 Which tables admit a source clock?"
+Volume VIII,S.32,5.8,Theorem,Exact separation and its limit,35,composite-exchange-and-force-readings.md,903,"5. One source, two receivers and a clock / 5.4 Which tables admit a source clock?"
+Volume VIII,S.33,5.9,Proposition,Calibrated separation at zero bias,36,composite-exchange-and-force-readings.md,960,"5. One source, two receivers and a clock / 5.5 A calibrated separation and a paired test"
+Volume VIII,C.22,6.1,Proposition,Clock response to relative alignment,39,composite-exchange-and-force-readings.md,1013,"6. Alignment, relative rates and the gravity comparison / 6.1 Clock alignment and the quadratic response"
